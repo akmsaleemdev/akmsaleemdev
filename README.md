@@ -51,4 +51,3 @@ Let’s build something impactful.
 
 <a href="http://www.github.com/akmsaleemdev"><img src="https://github-readme-streak-stats.herokuapp.com/?user=akmsaleemdev&stroke=10b981&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=10b981&currStreakLabel=0891b2&sideNums=10b981&sideLabels=10b981&dates=10b981&hide_border=true" /></a>
 
-<a href="https://github.com/akmsaleemdev" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmsaleemdev&langs_count=10&title_color=0891b2&text_color=10b981&icon_color=a855f7&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
